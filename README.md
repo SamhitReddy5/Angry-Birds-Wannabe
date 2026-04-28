@@ -6,11 +6,8 @@ A 2D physics-based game inspired by Angry Birds, developed using Unity. The game
 
 ## Demo
 
-Add your screen recording below:
+[Watch Gameplay](https://raw.githubusercontent.com/SamhitReddy5/Angry-Birds-Wannabe/main/Angry%20Birds%20Wannabe%20Gameplay.mp4)
 
-```
-(https://raw.githubusercontent.com/SamhitReddy5/Angry-Birds-Wannabe/main/Angry%20Birds%20Wannabe%20Gameplay.mp4)
-```
 ---
 
 ## Features
